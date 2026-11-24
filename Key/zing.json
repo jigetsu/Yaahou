@@ -1,0 +1,43 @@
+{
+    "base64": {
+        "keys": [
+            {
+                "kty": "oct",
+                "k": "a3w2qx8y_UN-ED-TWuoccQ",
+                "kid": "DUbm_07xkbH9j1nvtM_Bqg"
+            },
+            {
+                "kty": "oct",
+                "k": "jPXCSxaBBbyiSzWOsF9t9A",
+                "kid": "Z-UvS9z8UliYvgRG_rfxhQ"
+            },
+            {
+                "kty": "oct",
+                "k": "OYL8x4RAFOn-mIG5G3JMUQ",
+                "kid": "3gjDWsRAzFWXI2NXYzlgCQ"
+            },
+            {
+                "kty": "oct",
+                "k": "g2LqvU80T54RoI-r0iUtIg",
+                "kid": "oXxVqD7VXT2EOz08Vdt9bw"
+            },
+            {
+                "kty": "oct",
+                "k": "GZEUMAaEiS4cKgBYP5lWKA",
+                "kid": "acDxJ2jvEHfvIJEXblOhVA"
+            },
+            {
+                "kty": "oct",
+                "k": "GGMVvgSg3kyDW3msoc8D8g",
+                "kid": "ARAJ2G0GWG6xOWci5V_9Kw"
+            },
+            {
+                "kty": "oct",
+                "k": "v7jspp0P_pBWUVm6EEOvog",
+                "kid": "mi5l8SoQlNvRcbWAh2J1hQ"
+            }
+        ],
+        "type": "temporary"
+    },
+    "expire": 1795533157
+}
