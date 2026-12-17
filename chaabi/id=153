@@ -1,0 +1,87 @@
+"154": {
+    "name": "Sony SAB",
+    "output1": {
+      "base64": {
+        "keys": [
+          {
+            "kty": "oct",
+            "k": "wa4eUHWRYFK0P4R4dJhwoA",
+            "kid": "KTZwn47WWPeh7ro9LVT1fA"
+          },
+          {
+            "kty": "oct",
+            "k": "gfBU_hmpoWlCXOzv77vhVw",
+            "kid": "-OvpeQte7fViC222epoLIQ"
+          },
+          {
+            "kty": "oct",
+            "k": "xXNPEaBQTUSd7OTGqyYXXw",
+            "kid": "bED5mqd-VLm0qyfGecnLnA"
+          },
+          {
+            "kty": "oct",
+            "k": "TYP--t-lynV7jHXnGN0MXA",
+            "kid": "bpC3AwwQMPbKclPlpZKIDA"
+          }
+        ],
+        "type": "temporary"
+      },
+      "expire": 1797527087
+    },
+    "output2": {
+      "base64": {
+        "keys": [
+          {
+            "kty": "oct",
+            "k": "wa4eUHWRYFK0P4R4dJhwoA",
+            "kid": "KTZwn47WWPeh7ro9LVT1fA"
+          },
+          {
+            "kty": "oct",
+            "k": "xXNPEaBQTUSd7OTGqyYXXw",
+            "kid": "bED5mqd-VLm0qyfGecnLnA"
+          },
+          {
+            "kty": "oct",
+            "k": "jiKs-FVcn6sZI3jun8DaOw",
+            "kid": "3zhpuHU2rG6hKT9PBg4pjQ"
+          },
+          {
+            "kty": "oct",
+            "k": "bXJG6o5p5wtQiwe4zkzqyg",
+            "kid": "7XlXBWzS2jUDNT3FZ_79_Q"
+          }
+        ],
+        "type": "temporary"
+      },
+      "expire": 1797527089
+    },
+    "output3": {
+      "base64": {
+        "keys": [
+          {
+            "kty": "oct",
+            "k": "R3uq-iVh2F8rRFJUlxIntw",
+            "kid": "w5wBS_B9CtA96MgTf-YoCQ"
+          },
+          {
+            "kty": "oct",
+            "k": "wa4eUHWRYFK0P4R4dJhwoA",
+            "kid": "KTZwn47WWPeh7ro9LVT1fA"
+          },
+          {
+            "kty": "oct",
+            "k": "eWJHwNd9rXQLyR0qsA0bHg",
+            "kid": "jxWdtLor7FvKgzEKV1OnWQ"
+          },
+          {
+            "kty": "oct",
+            "k": "xXNPEaBQTUSd7OTGqyYXXw",
+            "kid": "bED5mqd-VLm0qyfGecnLnA"
+          }
+        ],
+        "type": "temporary"
+      },
+      "expire": 1797527091
+    }
+  },
