@@ -1,15 +1,15 @@
 {
   "290": {
     "name": "Sonic Tamil",
-    "output1": "",
-    "output2": "",
-    "output3": ""
+    "output1": "8934060cdabf562b8a4295810f46ae72:7f6d5d5b866b65b285356a744b7e8b0c,cfd95c897f0756ab8873f727a4e0e792:047873ad29a0c85379ab77a076034c55",
+    "output2": "cfd95c897f0756ab8873f727a4e0e792:047873ad29a0c85379ab77a076034c55,8934060cdabf562b8a4295810f46ae72:7f6d5d5b866b65b285356a744b7e8b0c",
+    "output3": "8934060cdabf562b8a4295810f46ae72:7f6d5d5b866b65b285356a744b7e8b0c,cfd95c897f0756ab8873f727a4e0e792:047873ad29a0c85379ab77a076034c55"
   },
   "546": {
     "name": "Nick Tamil",
-    "output1": "",
-    "output2": "",
-    "output3": ""
+    "output1": "3454b32a76d45400a137b830ee31fbbf:f005d497ac237696a2dbfc861d4dcbe5,e6786419387d5aa0a0357292c768aa07:70c9ed0aad8053dbcd40c4f0c1471732",
+    "output2": "e6786419387d5aa0a0357292c768aa07:70c9ed0aad8053dbcd40c4f0c1471732,3454b32a76d45400a137b830ee31fbbf:f005d497ac237696a2dbfc861d4dcbe5",
+    "output3": "3454b32a76d45400a137b830ee31fbbf:f005d497ac237696a2dbfc861d4dcbe5,e6786419387d5aa0a0357292c768aa07:70c9ed0aad8053dbcd40c4f0c1471732"
   },
   "557": {
     "name": "Chutti TV",
@@ -25,15 +25,9 @@
   },
   "709": {
     "name": "Adithya TV",
-    "output1": "",
-    "output2": "",
-    "output3": ""
-  },
-  "873": {
-    "name": "Sony Yay Tamil",
-    "output1": "",
-    "output2": "",
-    "output3": ""
+    "output1": "7fc0f050d8925828bfd7ab085ff4b4df:2a26f3d91dfb43e445f7b59a77f1a4cf,1583a0d355c054ffb3be3577ea6a5739:f57ad6e523739a200136bfc211264192",
+    "output2": "1583a0d355c054ffb3be3577ea6a5739:f57ad6e523739a200136bfc211264192,7fc0f050d8925828bfd7ab085ff4b4df:2a26f3d91dfb43e445f7b59a77f1a4cf",
+    "output3": "7fc0f050d8925828bfd7ab085ff4b4df:2a26f3d91dfb43e445f7b59a77f1a4cf,1583a0d355c054ffb3be3577ea6a5739:f57ad6e523739a200136bfc211264192"
   },
   "1356": {
     "name": "Zee Tamil HD",
@@ -43,8 +37,8 @@
   },
   "3430": {
     "name": "Discovery Tamil",
-    "output1": "",
-    "output2": "",
-    "output3": ""
+    "output1": "f62c7d44509b5e88bf90f047f9025d4e:f677d8ee27b54bbbe24d017741c5ed94,455e62f859da5f6f9c670a881c202d6a:7d32c418fb28c48887fd89cfcb389b69",
+    "output2": "455e62f859da5f6f9c670a881c202d6a:7d32c418fb28c48887fd89cfcb389b69,f62c7d44509b5e88bf90f047f9025d4e:f677d8ee27b54bbbe24d017741c5ed94",
+    "output3": "f62c7d44509b5e88bf90f047f9025d4e:f677d8ee27b54bbbe24d017741c5ed94,455e62f859da5f6f9c670a881c202d6a:7d32c418fb28c48887fd89cfcb389b69"
   }
 }
